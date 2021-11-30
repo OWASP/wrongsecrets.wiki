@@ -1,1 +1,0 @@
-Placeholder for challenge 1 write-up
