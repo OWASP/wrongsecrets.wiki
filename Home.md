@@ -33,6 +33,6 @@ Every challenge guide contains:
 - [Challenge 11](https://github.com/commjoen/wrongsecrets/wiki/Challenge-11)
 - [Challenge 12](https://github.com/commjoen/wrongsecrets/wiki/Challenge-12)
 
-## Support
+## Additional Support
 
 Need support? Contact us via OWASP Slack ([sign up here](https://owasp.org/slack/invite)), file a PR, file an issue, or use discussions. Please note that this is an OWASP volunteer-based project, so it might take a little while before we respond.
