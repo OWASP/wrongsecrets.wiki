@@ -20,6 +20,8 @@ Every challenge guide contains:
 - Step-by-step instructions on finding the secret
 - A take away message to prevent making these mistakes in real life
 
+Guides:
+
 - [Challenge 1](https://github.com/commjoen/wrongsecrets/wiki/Challenge-1)
 - [Challenge 2](https://github.com/commjoen/wrongsecrets/wiki/Challenge-2)
 - [Challenge 3](https://github.com/commjoen/wrongsecrets/wiki/Challenge-3)
