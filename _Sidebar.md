@@ -1,5 +1,6 @@
 # News
 
+- [Latest releases](https://github.com/commjoen/wrongsecrets/releases)
 - [Release 1.1.0 - GCP fully supported](https://github.com/commjoen/wrongsecrets/releases/tag/1.1.0)
 - [Release 1.0.0 - First milestone](https://github.com/commjoen/wrongsecrets/releases/tag/1.0.0)
 
