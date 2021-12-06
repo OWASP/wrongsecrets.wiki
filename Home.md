@@ -1,4 +1,4 @@
-<!-- ![WebGoat Logo](https://raw.githubusercontent.com/wiki/WebGoat/WebGoat/images/wg_logo_snag.png) -->
+![WrongSecrets Logo](https://raw.githubusercontent.com/wiki/commjoen/wrongsecrets/images/logo.png)
 
 # What is WrongSecrets?
 
